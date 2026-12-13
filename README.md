@@ -30,6 +30,15 @@ the readable sources:
 node scripts/minify.mjs
 ```
 
+## Checks
+
+```bash
+npm test
+```
+
+The test suite checks the public job-search CTA and the referral page copy
+contract. Run it after editing HTML, CSS, or `assets/refer.js`.
+
 ## Contributing
 
 This github repo is not accepting any contributions. 
