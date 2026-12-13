@@ -13,8 +13,8 @@ adds a stricter rule. Read `AGENTS.md` for layout and scope.
 
 ## Commands
 
-- Full gate: none configured yet; add one before the next behaviour change
-- Tests: none configured yet
+- Full gate: `npm test`
+- Tests: `npm test`
 
 ## Test-first in this repo
 

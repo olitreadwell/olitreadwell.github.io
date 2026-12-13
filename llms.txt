@@ -2,6 +2,8 @@
 
 Senior Software Engineer and Accessibility Advocate in Wellington, New Zealand. 10+ years building for the web: React, Next.js, TypeScript, Node.js, Ruby on Rails, C#/.NET, PostgreSQL.
 
+Open to senior software engineering roles in Wellington or remote. Available now.
+
 Also leads AI-assisted software delivery inside teams, not just personal use of the tools: building the agentic layer (MCP tooling, agent consumable checklists, review agents), rolling it out to a delivery team, owning CI/CD pipelines, build gates and monitoring, and working with LLM APIs and multi-agent pipelines. Teaches ChatGPT and GitHub Copilot use with the standard that the developer demonstrates understanding of the code rather than outsourcing it. Developed "The Cognitively-Kind Web," a framework for accessibility across diverse cognitive processing styles.
 
 ## Open source highlights

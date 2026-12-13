@@ -135,83 +135,26 @@
 
     <main id="main-content">
       <section id="intro">
-        <h2>Thanks for thinking of me</h2>
+        <h2>Hiring, or know a team that is?</h2>
         <p>
           Pick whichever channel is easiest. Each option below
           pre-fills a message you can edit before sending.
           Nothing is sent or stored. What you type stays in your
           browser until you hit send or paste.
         </p>
-      </section>
-
-      <section id="personalize" class="section-border-top">
-        <h2>Personalize (optional)</h2>
-        <p id="personalize-hint">
-          Filling these in updates the email, LinkedIn share, and
-          clipboard blurb below. All fields are optional.
+        <p>
+          <button id="copy-page-link" class="button" type="button">
+            Copy this page link
+          </button>
+          <a
+            class="button"
+            href="https://calendar.app.google/rjCZNUsxjo814vtd9"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Book a call with Oli (opens in new tab)">
+            Hiring? Book a call
+          </a>
         </p>
-        <form id="refer-form" method="get" aria-describedby="personalize-hint">
-          <fieldset>
-            <legend>About you</legend>
-            <div class="form-field">
-              <label for="your-name">Your name</label>
-              <input
-                id="your-name"
-                name="yourName"
-                type="text"
-                autocomplete="name"
-                placeholder="e.g. Sam Carter" />
-            </div>
-            <div class="form-field">
-              <label for="your-company">Your company</label>
-              <input
-                id="your-company"
-                name="yourCompany"
-                type="text"
-                autocomplete="organization"
-                placeholder="e.g. Acme Industries" />
-            </div>
-            <div class="form-field">
-              <label for="how-you-know">
-                How you know Oli
-              </label>
-              <input
-                id="how-you-know"
-                name="howYouKnow"
-                type="text"
-                placeholder="e.g. Former manager at WorkTango" />
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>What you'd like to say</legend>
-            <div class="form-field">
-              <label for="role-context">
-                Role or team they're hiring for
-              </label>
-              <input
-                id="role-context"
-                name="roleContext"
-                type="text"
-                placeholder="e.g. Senior Frontend Engineer" />
-            </div>
-            <div class="form-field">
-              <label for="your-vouch">
-                A line or two in your own words about Oli
-              </label>
-              <p class="hint">
-                Optional. Gets woven into the email body and
-                both blurbs. Makes the referral feel personal
-                instead of templated.
-              </p>
-              <textarea
-                id="your-vouch"
-                name="yourVouch"
-                rows="3"
-                placeholder="e.g. Oli is the kind of engineer who quietly raises the bar for everyone around him. Our codebase was visibly better six months after he joined."></textarea>
-            </div>
-          </fieldset>
-        </form>
       </section>
 
       <section id="ctas" class="section-border-top">
@@ -264,7 +207,7 @@
               <a
                 id="linkedin-cta"
                 class="button"
-                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Folitreadwell.com%2F"
+                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Folitreadwell.com%2Frefer%2F"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Open LinkedIn share (opens in new tab)">
@@ -294,6 +237,76 @@
         </div>
       </section>
 
+      <section id="personalize" class="section-border-top">
+        <h2>Personalize (optional)</h2>
+        <p id="personalize-hint">
+          Filling these in updates the email, LinkedIn share, and
+          clipboard blurb above. All fields are optional.
+        </p>
+        <form id="refer-form" method="get" aria-describedby="personalize-hint">
+          <fieldset>
+            <legend>About you</legend>
+            <div class="form-field">
+              <label for="your-name">Your name</label>
+              <input
+                id="your-name"
+                name="yourName"
+                type="text"
+                autocomplete="name"
+                placeholder="e.g. Sam Carter" />
+            </div>
+            <div class="form-field">
+              <label for="your-company">Your company</label>
+              <input
+                id="your-company"
+                name="yourCompany"
+                type="text"
+                autocomplete="organization"
+                placeholder="e.g. Acme Industries" />
+            </div>
+            <div class="form-field">
+              <label for="how-you-know">
+                How you know Oli
+              </label>
+              <input
+                id="how-you-know"
+                name="howYouKnow"
+                type="text"
+                placeholder="e.g. Former manager at Condé Nast" />
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>What you'd like to say</legend>
+            <div class="form-field">
+              <label for="role-context">
+                Role or team they're hiring for
+              </label>
+              <input
+                id="role-context"
+                name="roleContext"
+                type="text"
+                placeholder="e.g. Senior Frontend Engineer" />
+            </div>
+            <div class="form-field">
+              <label for="your-vouch">
+                A line or two in your own words about Oli
+              </label>
+              <p class="hint">
+                Optional. Gets woven into the email body and
+                both blurbs. Makes the referral feel personal
+                instead of templated.
+              </p>
+              <textarea
+                id="your-vouch"
+                name="yourVouch"
+                rows="3"
+                placeholder="e.g. Oli is the kind of engineer who quietly raises the bar for everyone around him. Our codebase was visibly better six months after he joined."></textarea>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+
       <section id="about-oli" class="section-border-top">
         <h2>Quick facts (in case it helps)</h2>
         <ul>
@@ -302,13 +315,13 @@
             TypeScript, Node.js, Ruby on Rails, PostgreSQL).
           </li>
           <li>
-            Open to senior IC roles, remote or in-person.
+            Open to senior IC roles in Wellington or remote. Available now.
           </li>
           <li>
             Track record: 100%+ subscription revenue growth at
             Cond&eacute; Nast (paywall architecture across 26
             brands); 20% page-load reduction and 15% engagement
-            lift at WorkTango (Rewards rebuild).
+            lift on an HR/rewards SaaS platform.
           </li>
           <li>
             Focus areas: accessibility, design systems,

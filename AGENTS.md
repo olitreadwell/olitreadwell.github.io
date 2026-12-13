@@ -12,4 +12,4 @@ olitreadwell.github.io. Stack: Documentation or static content.
 
 ## Must pass
 
-`<command>` before every commit.
+`npm test` before every commit.

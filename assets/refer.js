@@ -1,8 +1,10 @@
 (function () {
   const SUBJECT = "Have you met Oli Treadwell? Senior Software Engineer";
+  const SITE_URL = "https://olitreadwell.com";
+  const REFER_URL = "https://olitreadwell.com/refer/";
   const LINKEDIN_SHARE_URL =
     "https://www.linkedin.com/sharing/share-offsite/?url=" +
-    encodeURIComponent("https://olitreadwell.github.io/");
+    encodeURIComponent(REFER_URL);
   const STORAGE_KEY = "refer-draft-v2";
 
   const form = document.getElementById("refer-form");
@@ -12,6 +14,7 @@
   const linkedinBlurbPreview = document.getElementById("linkedin-blurb-preview");
   const copyLinkedinBtn = document.getElementById("copy-linkedin");
   const copyBtn = document.getElementById("copy-cta");
+  const copyPageBtn = document.getElementById("copy-page-link");
   const blurbPreview = document.getElementById("blurb-preview");
   const toast = document.getElementById("toast");
 
@@ -49,10 +52,11 @@
       "",
       "Two examples from his recent work:",
       "- 100%+ subscription revenue growth at Condé Nast, where he led the paywall architecture across 26 media brands.",
-      "- 30% page-load reduction and 15% engagement lift at WorkTango, where he rebuilt the Rewards platform from Rails to React.",
+      "- 20% page-load reduction and 15% engagement lift on an HR/rewards SaaS platform, where he rebuilt the Rewards platform from Rails to React.",
       "",
       "Links:",
-      "Site: https://olitreadwell.github.io",
+      `Site: ${SITE_URL}`,
+      `Refer Oli: ${REFER_URL}`,
       "Resume: https://github.com/olitreadwell/resume",
       "LinkedIn: https://www.linkedin.com/in/olitreadwell/",
       "Schedule a meeting with Oli: https://calendar.app.google/rjCZNUsxjo814vtd9",
@@ -68,14 +72,15 @@
     const lines = [
       "Sharing this in case it's useful for someone in your network.",
       "",
-      "Oli Treadwell is a senior software engineer with 10+ years across media, HR tech, healthcare, and compliance (React, Next.js, TypeScript, Node.js, and Ruby on Rails). He's open to senior IC roles and worth a conversation.",
+      "Oli Treadwell is a senior software engineer with 10+ years across media, HR tech, healthcare, and compliance (React, Next.js, TypeScript, Node.js, and Ruby on Rails). He's open to senior IC roles in Wellington or remote and worth a conversation.",
     ];
     if (v.yourVouch) {
       lines.push("", v.yourVouch);
     }
     lines.push(
       "",
-      "Site: https://olitreadwell.github.io",
+      `Site: ${SITE_URL}`,
+      `Refer Oli: ${REFER_URL}`,
       "LinkedIn: https://www.linkedin.com/in/olitreadwell/",
       "Schedule a meeting: https://calendar.app.google/rjCZNUsxjo814vtd9"
     );
@@ -97,7 +102,8 @@
     }
     lines.push(
       "",
-      "Site: https://olitreadwell.github.io",
+      `Site: ${SITE_URL}`,
+      `Refer Oli: ${REFER_URL}`,
       "Resume: https://github.com/olitreadwell/resume",
       "LinkedIn: https://www.linkedin.com/in/olitreadwell/",
       "Schedule a meeting: https://calendar.app.google/rjCZNUsxjo814vtd9"
@@ -156,6 +162,7 @@
   copyLinkedinBtn.addEventListener("click", () =>
     copyText(linkedinBlurbPreview.textContent)
   );
+  copyPageBtn.addEventListener("click", () => copyText(REFER_URL));
 
   function saveDraft(v) {
     try {
